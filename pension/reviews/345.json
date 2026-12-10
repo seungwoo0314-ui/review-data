@@ -1,0 +1,2560 @@
+{
+ "round": 345,
+ "draw": {
+  "round": 345,
+  "date": "2026-12-10",
+  "group": 4,
+  "number": "408182",
+  "bonus": "682465",
+  "winners": [
+   2,
+   8,
+   81,
+   639,
+   6749,
+   64466,
+   638885,
+   5
+  ],
+  "prizes": [
+   1680000000,
+   120000000,
+   1000000,
+   100000,
+   50000,
+   5000,
+   1000,
+   120000000
+  ]
+ },
+ "mode": "live",
+ "publishedAt": "2026-12-03T11:13:06.910Z",
+ "reviewedAt": "2026-12-10T11:13:06.825Z",
+ "results": [
+  {
+   "strategy": "hot",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 2,
+     "number": "694952",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B",
+     "group": 4,
+     "number": "644332",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "C",
+     "group": 4,
+     "number": "699710",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D",
+     "group": 2,
+     "number": "694613",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E",
+     "group": 5,
+     "number": "654050",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A2",
+     "group": 4,
+     "number": "091354",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B2",
+     "group": 1,
+     "number": "194931",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C2",
+     "group": 4,
+     "number": "236917",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D2",
+     "group": 2,
+     "number": "696930",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "659697",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A3",
+     "group": 4,
+     "number": "589912",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B3",
+     "group": 4,
+     "number": "051513",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C3",
+     "group": 4,
+     "number": "104512",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D3",
+     "group": 2,
+     "number": "194572",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "204102",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "A4",
+     "group": 4,
+     "number": "654012",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B4",
+     "group": 4,
+     "number": "644505",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C4",
+     "group": 1,
+     "number": "099199",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D4",
+     "group": 5,
+     "number": "246111",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E4",
+     "group": 1,
+     "number": "582023",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A5",
+     "group": 3,
+     "number": "658110",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B5",
+     "group": 5,
+     "number": "155933",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C5",
+     "group": 2,
+     "number": "124710",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D5",
+     "group": 4,
+     "number": "691150",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E5",
+     "group": 4,
+     "number": "054117",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A6",
+     "group": 3,
+     "number": "159914",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B6",
+     "group": 3,
+     "number": "196349",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C6",
+     "group": 2,
+     "number": "159562",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D6",
+     "group": 4,
+     "number": "150035",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E6",
+     "group": 5,
+     "number": "659712",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "A7",
+     "group": 2,
+     "number": "654610",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B7",
+     "group": 3,
+     "number": "685599",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C7",
+     "group": 3,
+     "number": "024903",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D7",
+     "group": 1,
+     "number": "255729",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E7",
+     "group": 3,
+     "number": "054412",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "A8",
+     "group": 2,
+     "number": "184769",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B8",
+     "group": 2,
+     "number": "622099",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C8",
+     "group": 3,
+     "number": "038719",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D8",
+     "group": 3,
+     "number": "199721",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E8",
+     "group": 3,
+     "number": "954559",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A9",
+     "group": 4,
+     "number": "578512",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B9",
+     "group": 1,
+     "number": "614212",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "C9",
+     "group": 3,
+     "number": "158501",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D9",
+     "group": 2,
+     "number": "098739",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E9",
+     "group": 1,
+     "number": "094910",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A10",
+     "group": 3,
+     "number": "091942",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B10",
+     "group": 3,
+     "number": "606919",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C10",
+     "group": 1,
+     "number": "294070",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D10",
+     "group": 4,
+     "number": "455131",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E10",
+     "group": 2,
+     "number": "656534",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    }
+   ]
+  },
+  {
+   "strategy": "cold",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 3,
+     "number": "443048",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B",
+     "group": 1,
+     "number": "843638",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C",
+     "group": 1,
+     "number": "827556",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D",
+     "group": 2,
+     "number": "868686",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E",
+     "group": 1,
+     "number": "223480",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A2",
+     "group": 4,
+     "number": "412650",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B2",
+     "group": 1,
+     "number": "603670",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C2",
+     "group": 2,
+     "number": "443640",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D2",
+     "group": 3,
+     "number": "863658",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E2",
+     "group": 4,
+     "number": "617248",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A3",
+     "group": 2,
+     "number": "463076",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B3",
+     "group": 4,
+     "number": "817600",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C3",
+     "group": 5,
+     "number": "816258",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D3",
+     "group": 3,
+     "number": "819790",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E3",
+     "group": 5,
+     "number": "703443",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A4",
+     "group": 2,
+     "number": "413004",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B4",
+     "group": 5,
+     "number": "453680",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C4",
+     "group": 2,
+     "number": "863606",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D4",
+     "group": 5,
+     "number": "693688",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E4",
+     "group": 5,
+     "number": "403028",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A5",
+     "group": 4,
+     "number": "427208",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B5",
+     "group": 4,
+     "number": "813688",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C5",
+     "group": 5,
+     "number": "847686",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D5",
+     "group": 2,
+     "number": "842658",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E5",
+     "group": 3,
+     "number": "213676",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A6",
+     "group": 3,
+     "number": "823648",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B6",
+     "group": 3,
+     "number": "813403",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C6",
+     "group": 2,
+     "number": "437500",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D6",
+     "group": 2,
+     "number": "813408",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E6",
+     "group": 5,
+     "number": "743648",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A7",
+     "group": 2,
+     "number": "317200",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B7",
+     "group": 4,
+     "number": "423248",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C7",
+     "group": 4,
+     "number": "323406",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D7",
+     "group": 4,
+     "number": "846608",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E7",
+     "group": 3,
+     "number": "233645",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A8",
+     "group": 2,
+     "number": "223688",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B8",
+     "group": 5,
+     "number": "417675",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C8",
+     "group": 2,
+     "number": "815276",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "818608",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E8",
+     "group": 2,
+     "number": "813700",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A9",
+     "group": 5,
+     "number": "217608",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B9",
+     "group": 5,
+     "number": "237750",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C9",
+     "group": 4,
+     "number": "807746",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D9",
+     "group": 4,
+     "number": "823723",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E9",
+     "group": 4,
+     "number": "413780",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A10",
+     "group": 2,
+     "number": "843606",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B10",
+     "group": 3,
+     "number": "405680",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C10",
+     "group": 1,
+     "number": "403688",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D10",
+     "group": 4,
+     "number": "837788",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E10",
+     "group": 4,
+     "number": "323608",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    }
+   ]
+  },
+  {
+   "strategy": "balanced",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 5,
+     "number": "356440",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B",
+     "group": 1,
+     "number": "711728",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C",
+     "group": 1,
+     "number": "611486",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D",
+     "group": 2,
+     "number": "928935",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E",
+     "group": 4,
+     "number": "616035",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A2",
+     "group": 1,
+     "number": "848072",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B2",
+     "group": 5,
+     "number": "186735",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C2",
+     "group": 1,
+     "number": "915306",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D2",
+     "group": 3,
+     "number": "412137",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E2",
+     "group": 1,
+     "number": "007718",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A3",
+     "group": 1,
+     "number": "409197",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B3",
+     "group": 1,
+     "number": "509902",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "C3",
+     "group": 2,
+     "number": "830456",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D3",
+     "group": 5,
+     "number": "382076",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "733866",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A4",
+     "group": 4,
+     "number": "007567",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "401563",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C4",
+     "group": 3,
+     "number": "787084",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D4",
+     "group": 1,
+     "number": "478206",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E4",
+     "group": 2,
+     "number": "314392",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "A5",
+     "group": 3,
+     "number": "390528",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B5",
+     "group": 3,
+     "number": "152940",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C5",
+     "group": 5,
+     "number": "684432",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D5",
+     "group": 3,
+     "number": "165833",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E5",
+     "group": 2,
+     "number": "139227",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A6",
+     "group": 5,
+     "number": "213913",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B6",
+     "group": 5,
+     "number": "485350",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C6",
+     "group": 3,
+     "number": "759354",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D6",
+     "group": 5,
+     "number": "480523",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E6",
+     "group": 1,
+     "number": "910889",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A7",
+     "group": 5,
+     "number": "966015",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B7",
+     "group": 3,
+     "number": "130937",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C7",
+     "group": 3,
+     "number": "911327",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D7",
+     "group": 5,
+     "number": "039982",
+     "suffix": 2,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 6,
+     "prize": 5000
+    },
+    {
+     "label": "E7",
+     "group": 5,
+     "number": "678014",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A8",
+     "group": 5,
+     "number": "807220",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B8",
+     "group": 4,
+     "number": "662115",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C8",
+     "group": 3,
+     "number": "537302",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "468226",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E8",
+     "group": 5,
+     "number": "151690",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A9",
+     "group": 2,
+     "number": "791828",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B9",
+     "group": 3,
+     "number": "302099",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C9",
+     "group": 3,
+     "number": "812498",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D9",
+     "group": 4,
+     "number": "676551",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E9",
+     "group": 3,
+     "number": "475710",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A10",
+     "group": 4,
+     "number": "472829",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B10",
+     "group": 1,
+     "number": "335799",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C10",
+     "group": 3,
+     "number": "504990",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D10",
+     "group": 1,
+     "number": "635845",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E10",
+     "group": 4,
+     "number": "667353",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    }
+   ]
+  },
+  {
+   "strategy": "saju",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 5,
+     "number": "925195",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B",
+     "group": 5,
+     "number": "453905",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C",
+     "group": 5,
+     "number": "250700",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D",
+     "group": 4,
+     "number": "875529",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E",
+     "group": 4,
+     "number": "250507",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A2",
+     "group": 3,
+     "number": "255457",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B2",
+     "group": 3,
+     "number": "632108",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C2",
+     "group": 3,
+     "number": "782907",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D2",
+     "group": 1,
+     "number": "909044",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "545157",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A3",
+     "group": 1,
+     "number": "015989",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B3",
+     "group": 5,
+     "number": "495876",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C3",
+     "group": 3,
+     "number": "277677",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D3",
+     "group": 5,
+     "number": "029541",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "092453",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A4",
+     "group": 1,
+     "number": "075552",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B4",
+     "group": 1,
+     "number": "192155",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C4",
+     "group": 5,
+     "number": "340455",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D4",
+     "group": 3,
+     "number": "817453",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E4",
+     "group": 2,
+     "number": "060352",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "A5",
+     "group": 5,
+     "number": "755798",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B5",
+     "group": 2,
+     "number": "005920",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C5",
+     "group": 2,
+     "number": "509904",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D5",
+     "group": 1,
+     "number": "500740",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E5",
+     "group": 4,
+     "number": "025500",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A6",
+     "group": 3,
+     "number": "567996",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B6",
+     "group": 1,
+     "number": "408917",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C6",
+     "group": 4,
+     "number": "009009",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D6",
+     "group": 5,
+     "number": "959000",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E6",
+     "group": 1,
+     "number": "944459",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A7",
+     "group": 5,
+     "number": "207909",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B7",
+     "group": 4,
+     "number": "019495",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C7",
+     "group": 5,
+     "number": "595104",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D7",
+     "group": 4,
+     "number": "419914",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E7",
+     "group": 4,
+     "number": "947510",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A8",
+     "group": 3,
+     "number": "796570",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B8",
+     "group": 4,
+     "number": "950056",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C8",
+     "group": 3,
+     "number": "625504",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "950127",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E8",
+     "group": 5,
+     "number": "489107",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A9",
+     "group": 1,
+     "number": "702526",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B9",
+     "group": 2,
+     "number": "788155",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C9",
+     "group": 4,
+     "number": "257792",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D9",
+     "group": 4,
+     "number": "950702",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "E9",
+     "group": 1,
+     "number": "004574",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A10",
+     "group": 1,
+     "number": "562743",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B10",
+     "group": 5,
+     "number": "989552",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "C10",
+     "group": 5,
+     "number": "079074",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D10",
+     "group": 1,
+     "number": "505452",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "E10",
+     "group": 1,
+     "number": "515580",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    }
+   ]
+  },
+  {
+   "strategy": "random",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 5,
+     "number": "176335",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B",
+     "group": 5,
+     "number": "320234",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C",
+     "group": 4,
+     "number": "400332",
+     "suffix": 1,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D",
+     "group": 4,
+     "number": "360504",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E",
+     "group": 5,
+     "number": "463189",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A2",
+     "group": 2,
+     "number": "931475",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B2",
+     "group": 1,
+     "number": "246299",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C2",
+     "group": 3,
+     "number": "722563",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D2",
+     "group": 5,
+     "number": "766244",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "647297",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A3",
+     "group": 1,
+     "number": "965933",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B3",
+     "group": 2,
+     "number": "569581",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C3",
+     "group": 3,
+     "number": "922988",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D3",
+     "group": 1,
+     "number": "816387",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E3",
+     "group": 1,
+     "number": "696390",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A4",
+     "group": 2,
+     "number": "915972",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "410899",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C4",
+     "group": 4,
+     "number": "318168",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D4",
+     "group": 5,
+     "number": "790839",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E4",
+     "group": 5,
+     "number": "178637",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A5",
+     "group": 3,
+     "number": "114562",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "B5",
+     "group": 5,
+     "number": "104928",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C5",
+     "group": 4,
+     "number": "238546",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D5",
+     "group": 1,
+     "number": "844006",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E5",
+     "group": 1,
+     "number": "231933",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A6",
+     "group": 3,
+     "number": "883558",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B6",
+     "group": 2,
+     "number": "410436",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C6",
+     "group": 3,
+     "number": "984092",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D6",
+     "group": 2,
+     "number": "538025",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E6",
+     "group": 4,
+     "number": "016084",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A7",
+     "group": 1,
+     "number": "668758",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B7",
+     "group": 3,
+     "number": "238472",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "C7",
+     "group": 1,
+     "number": "944624",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D7",
+     "group": 2,
+     "number": "102977",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E7",
+     "group": 3,
+     "number": "242831",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A8",
+     "group": 2,
+     "number": "263934",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B8",
+     "group": 3,
+     "number": "428107",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C8",
+     "group": 2,
+     "number": "810760",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "330531",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E8",
+     "group": 3,
+     "number": "275110",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A9",
+     "group": 1,
+     "number": "592549",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B9",
+     "group": 4,
+     "number": "355608",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C9",
+     "group": 2,
+     "number": "907972",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    },
+    {
+     "label": "D9",
+     "group": 3,
+     "number": "422417",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E9",
+     "group": 3,
+     "number": "660400",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "A10",
+     "group": 4,
+     "number": "769907",
+     "suffix": 0,
+     "groupHit": true,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "B10",
+     "group": 1,
+     "number": "451750",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "C10",
+     "group": 1,
+     "number": "537686",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "D10",
+     "group": 3,
+     "number": "981454",
+     "suffix": 0,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 0,
+     "prize": 0
+    },
+    {
+     "label": "E10",
+     "group": 2,
+     "number": "659232",
+     "suffix": 1,
+     "groupHit": false,
+     "bonusHit": false,
+     "rank": 7,
+     "prize": 1000
+    }
+   ]
+  }
+ ]
+}
