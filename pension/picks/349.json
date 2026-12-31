@@ -1,0 +1,1289 @@
+{
+ "round": 349,
+ "drawDate": "2027-01-07",
+ "basedOnRound": 348,
+ "publishedAt": "2026-12-31T11:13:08.535Z",
+ "mode": "live",
+ "picks": [
+  {
+   "strategy": "hot",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 4,
+     "number": "978542"
+    },
+    {
+     "label": "B",
+     "group": 3,
+     "number": "004529"
+    },
+    {
+     "label": "C",
+     "group": 4,
+     "number": "998713"
+    },
+    {
+     "label": "D",
+     "group": 4,
+     "number": "478520"
+    },
+    {
+     "label": "E",
+     "group": 4,
+     "number": "094313"
+    },
+    {
+     "label": "A2",
+     "group": 3,
+     "number": "155182"
+    },
+    {
+     "label": "B2",
+     "group": 4,
+     "number": "499264"
+    },
+    {
+     "label": "C2",
+     "group": 4,
+     "number": "129932"
+    },
+    {
+     "label": "D2",
+     "group": 1,
+     "number": "654342"
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "294131"
+    },
+    {
+     "label": "A3",
+     "group": 4,
+     "number": "151593"
+    },
+    {
+     "label": "B3",
+     "group": 3,
+     "number": "294142"
+    },
+    {
+     "label": "C3",
+     "group": 3,
+     "number": "539382"
+    },
+    {
+     "label": "D3",
+     "group": 5,
+     "number": "959542"
+    },
+    {
+     "label": "E3",
+     "group": 5,
+     "number": "159714"
+    },
+    {
+     "label": "A4",
+     "group": 5,
+     "number": "029142"
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "778512"
+    },
+    {
+     "label": "C4",
+     "group": 4,
+     "number": "691741"
+    },
+    {
+     "label": "D4",
+     "group": 3,
+     "number": "956122"
+    },
+    {
+     "label": "E4",
+     "group": 3,
+     "number": "602725"
+    },
+    {
+     "label": "A5",
+     "group": 1,
+     "number": "326182"
+    },
+    {
+     "label": "B5",
+     "group": 1,
+     "number": "159882"
+    },
+    {
+     "label": "C5",
+     "group": 5,
+     "number": "191372"
+    },
+    {
+     "label": "D5",
+     "group": 3,
+     "number": "405954"
+    },
+    {
+     "label": "E5",
+     "group": 3,
+     "number": "994181"
+    },
+    {
+     "label": "A6",
+     "group": 4,
+     "number": "498584"
+    },
+    {
+     "label": "B6",
+     "group": 4,
+     "number": "648129"
+    },
+    {
+     "label": "C6",
+     "group": 3,
+     "number": "645339"
+    },
+    {
+     "label": "D6",
+     "group": 4,
+     "number": "199732"
+    },
+    {
+     "label": "E6",
+     "group": 3,
+     "number": "258172"
+    },
+    {
+     "label": "A7",
+     "group": 2,
+     "number": "628742"
+    },
+    {
+     "label": "B7",
+     "group": 2,
+     "number": "999103"
+    },
+    {
+     "label": "C7",
+     "group": 3,
+     "number": "129012"
+    },
+    {
+     "label": "D7",
+     "group": 3,
+     "number": "629116"
+    },
+    {
+     "label": "E7",
+     "group": 4,
+     "number": "394941"
+    },
+    {
+     "label": "A8",
+     "group": 4,
+     "number": "171712"
+    },
+    {
+     "label": "B8",
+     "group": 3,
+     "number": "644143"
+    },
+    {
+     "label": "C8",
+     "group": 4,
+     "number": "051123"
+    },
+    {
+     "label": "D8",
+     "group": 3,
+     "number": "950917"
+    },
+    {
+     "label": "E8",
+     "group": 2,
+     "number": "094340"
+    },
+    {
+     "label": "A9",
+     "group": 4,
+     "number": "619935"
+    },
+    {
+     "label": "B9",
+     "group": 2,
+     "number": "659129"
+    },
+    {
+     "label": "C9",
+     "group": 2,
+     "number": "654713"
+    },
+    {
+     "label": "D9",
+     "group": 4,
+     "number": "698144"
+    },
+    {
+     "label": "E9",
+     "group": 2,
+     "number": "651915"
+    },
+    {
+     "label": "A10",
+     "group": 4,
+     "number": "601042"
+    },
+    {
+     "label": "B10",
+     "group": 4,
+     "number": "959922"
+    },
+    {
+     "label": "C10",
+     "group": 3,
+     "number": "628931"
+    },
+    {
+     "label": "D10",
+     "group": 5,
+     "number": "305115"
+    },
+    {
+     "label": "E10",
+     "group": 1,
+     "number": "104978"
+    }
+   ],
+   "note": "최근 24회 최다 조: 3조(8회) · 끝자리 최다: 2"
+  },
+  {
+   "strategy": "cold",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 5,
+     "number": "833955"
+    },
+    {
+     "label": "B",
+     "group": 3,
+     "number": "742608"
+    },
+    {
+     "label": "C",
+     "group": 3,
+     "number": "833438"
+    },
+    {
+     "label": "D",
+     "group": 3,
+     "number": "247400"
+    },
+    {
+     "label": "E",
+     "group": 3,
+     "number": "847675"
+    },
+    {
+     "label": "A2",
+     "group": 3,
+     "number": "443678"
+    },
+    {
+     "label": "B2",
+     "group": 1,
+     "number": "747608"
+    },
+    {
+     "label": "C2",
+     "group": 1,
+     "number": "843830"
+    },
+    {
+     "label": "D2",
+     "group": 2,
+     "number": "847070"
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "843490"
+    },
+    {
+     "label": "A3",
+     "group": 1,
+     "number": "847658"
+    },
+    {
+     "label": "B3",
+     "group": 3,
+     "number": "173405"
+    },
+    {
+     "label": "C3",
+     "group": 2,
+     "number": "133679"
+    },
+    {
+     "label": "D3",
+     "group": 3,
+     "number": "747470"
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "243638"
+    },
+    {
+     "label": "A4",
+     "group": 1,
+     "number": "237078"
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "837400"
+    },
+    {
+     "label": "C4",
+     "group": 3,
+     "number": "837408"
+    },
+    {
+     "label": "D4",
+     "group": 2,
+     "number": "463508"
+    },
+    {
+     "label": "E4",
+     "group": 2,
+     "number": "893470"
+    },
+    {
+     "label": "A5",
+     "group": 3,
+     "number": "843458"
+    },
+    {
+     "label": "B5",
+     "group": 4,
+     "number": "263470"
+    },
+    {
+     "label": "C5",
+     "group": 1,
+     "number": "887818"
+    },
+    {
+     "label": "D5",
+     "group": 2,
+     "number": "765878"
+    },
+    {
+     "label": "E5",
+     "group": 5,
+     "number": "597878"
+    },
+    {
+     "label": "A6",
+     "group": 2,
+     "number": "042675"
+    },
+    {
+     "label": "B6",
+     "group": 5,
+     "number": "241431"
+    },
+    {
+     "label": "C6",
+     "group": 1,
+     "number": "833138"
+    },
+    {
+     "label": "D6",
+     "group": 4,
+     "number": "866838"
+    },
+    {
+     "label": "E6",
+     "group": 5,
+     "number": "875859"
+    },
+    {
+     "label": "A7",
+     "group": 4,
+     "number": "893670"
+    },
+    {
+     "label": "B7",
+     "group": 4,
+     "number": "847406"
+    },
+    {
+     "label": "C7",
+     "group": 4,
+     "number": "243408"
+    },
+    {
+     "label": "D7",
+     "group": 5,
+     "number": "265558"
+    },
+    {
+     "label": "E7",
+     "group": 4,
+     "number": "765078"
+    },
+    {
+     "label": "A8",
+     "group": 1,
+     "number": "893601"
+    },
+    {
+     "label": "B8",
+     "group": 2,
+     "number": "793408"
+    },
+    {
+     "label": "C8",
+     "group": 1,
+     "number": "862908"
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "747678"
+    },
+    {
+     "label": "E8",
+     "group": 2,
+     "number": "842438"
+    },
+    {
+     "label": "A9",
+     "group": 2,
+     "number": "297650"
+    },
+    {
+     "label": "B9",
+     "group": 3,
+     "number": "193678"
+    },
+    {
+     "label": "C9",
+     "group": 5,
+     "number": "865609"
+    },
+    {
+     "label": "D9",
+     "group": 4,
+     "number": "833408"
+    },
+    {
+     "label": "E9",
+     "group": 2,
+     "number": "842409"
+    },
+    {
+     "label": "A10",
+     "group": 5,
+     "number": "165308"
+    },
+    {
+     "label": "B10",
+     "group": 4,
+     "number": "737698"
+    },
+    {
+     "label": "C10",
+     "group": 5,
+     "number": "882608"
+    },
+    {
+     "label": "D10",
+     "group": 3,
+     "number": "865733"
+    },
+    {
+     "label": "E10",
+     "group": 5,
+     "number": "832498"
+    }
+   ],
+   "note": "자리별 가장 오래 안 나온 숫자: 843608"
+  },
+  {
+   "strategy": "balanced",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 5,
+     "number": "610572"
+    },
+    {
+     "label": "B",
+     "group": 1,
+     "number": "243919"
+    },
+    {
+     "label": "C",
+     "group": 4,
+     "number": "131537"
+    },
+    {
+     "label": "D",
+     "group": 3,
+     "number": "508770"
+    },
+    {
+     "label": "E",
+     "group": 3,
+     "number": "803578"
+    },
+    {
+     "label": "A2",
+     "group": 4,
+     "number": "902349"
+    },
+    {
+     "label": "B2",
+     "group": 2,
+     "number": "628316"
+    },
+    {
+     "label": "C2",
+     "group": 5,
+     "number": "414550"
+    },
+    {
+     "label": "D2",
+     "group": 5,
+     "number": "996125"
+    },
+    {
+     "label": "E2",
+     "group": 5,
+     "number": "578573"
+    },
+    {
+     "label": "A3",
+     "group": 3,
+     "number": "384708"
+    },
+    {
+     "label": "B3",
+     "group": 4,
+     "number": "557040"
+    },
+    {
+     "label": "C3",
+     "group": 1,
+     "number": "652385"
+    },
+    {
+     "label": "D3",
+     "group": 1,
+     "number": "115097"
+    },
+    {
+     "label": "E3",
+     "group": 5,
+     "number": "470630"
+    },
+    {
+     "label": "A4",
+     "group": 4,
+     "number": "734846"
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "841286"
+    },
+    {
+     "label": "C4",
+     "group": 5,
+     "number": "429943"
+    },
+    {
+     "label": "D4",
+     "group": 1,
+     "number": "725476"
+    },
+    {
+     "label": "E4",
+     "group": 2,
+     "number": "565269"
+    },
+    {
+     "label": "A5",
+     "group": 5,
+     "number": "811834"
+    },
+    {
+     "label": "B5",
+     "group": 3,
+     "number": "649439"
+    },
+    {
+     "label": "C5",
+     "group": 5,
+     "number": "336458"
+    },
+    {
+     "label": "D5",
+     "group": 3,
+     "number": "144571"
+    },
+    {
+     "label": "E5",
+     "group": 5,
+     "number": "375517"
+    },
+    {
+     "label": "A6",
+     "group": 2,
+     "number": "907257"
+    },
+    {
+     "label": "B6",
+     "group": 1,
+     "number": "132763"
+    },
+    {
+     "label": "C6",
+     "group": 4,
+     "number": "204780"
+    },
+    {
+     "label": "D6",
+     "group": 1,
+     "number": "936026"
+    },
+    {
+     "label": "E6",
+     "group": 5,
+     "number": "584573"
+    },
+    {
+     "label": "A7",
+     "group": 2,
+     "number": "881257"
+    },
+    {
+     "label": "B7",
+     "group": 1,
+     "number": "534513"
+    },
+    {
+     "label": "C7",
+     "group": 1,
+     "number": "635518"
+    },
+    {
+     "label": "D7",
+     "group": 2,
+     "number": "225389"
+    },
+    {
+     "label": "E7",
+     "group": 1,
+     "number": "129253"
+    },
+    {
+     "label": "A8",
+     "group": 2,
+     "number": "038158"
+    },
+    {
+     "label": "B8",
+     "group": 5,
+     "number": "947655"
+    },
+    {
+     "label": "C8",
+     "group": 4,
+     "number": "285836"
+    },
+    {
+     "label": "D8",
+     "group": 1,
+     "number": "418967"
+    },
+    {
+     "label": "E8",
+     "group": 2,
+     "number": "964243"
+    },
+    {
+     "label": "A9",
+     "group": 5,
+     "number": "155766"
+    },
+    {
+     "label": "B9",
+     "group": 4,
+     "number": "961219"
+    },
+    {
+     "label": "C9",
+     "group": 5,
+     "number": "858075"
+    },
+    {
+     "label": "D9",
+     "group": 5,
+     "number": "765837"
+    },
+    {
+     "label": "E9",
+     "group": 2,
+     "number": "947418"
+    },
+    {
+     "label": "A10",
+     "group": 3,
+     "number": "481558"
+    },
+    {
+     "label": "B10",
+     "group": 2,
+     "number": "144379"
+    },
+    {
+     "label": "C10",
+     "group": 4,
+     "number": "142887"
+    },
+    {
+     "label": "D10",
+     "group": 3,
+     "number": "985316"
+    },
+    {
+     "label": "E10",
+     "group": 2,
+     "number": "468716"
+    }
+   ],
+   "note": "자릿수 합 18~36, 같은 숫자 3회 이상 반복 없음"
+  },
+  {
+   "strategy": "saju",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 2,
+     "number": "773973"
+    },
+    {
+     "label": "B",
+     "group": 4,
+     "number": "524562"
+    },
+    {
+     "label": "C",
+     "group": 5,
+     "number": "571296"
+    },
+    {
+     "label": "D",
+     "group": 1,
+     "number": "778939"
+    },
+    {
+     "label": "E",
+     "group": 2,
+     "number": "372930"
+    },
+    {
+     "label": "A2",
+     "group": 3,
+     "number": "222285"
+    },
+    {
+     "label": "B2",
+     "group": 4,
+     "number": "220029"
+    },
+    {
+     "label": "C2",
+     "group": 3,
+     "number": "772250"
+    },
+    {
+     "label": "D2",
+     "group": 3,
+     "number": "003705"
+    },
+    {
+     "label": "E2",
+     "group": 2,
+     "number": "087382"
+    },
+    {
+     "label": "A3",
+     "group": 4,
+     "number": "852787"
+    },
+    {
+     "label": "B3",
+     "group": 1,
+     "number": "880321"
+    },
+    {
+     "label": "C3",
+     "group": 4,
+     "number": "872286"
+    },
+    {
+     "label": "D3",
+     "group": 5,
+     "number": "737087"
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "527577"
+    },
+    {
+     "label": "A4",
+     "group": 1,
+     "number": "542773"
+    },
+    {
+     "label": "B4",
+     "group": 2,
+     "number": "308836"
+    },
+    {
+     "label": "C4",
+     "group": 3,
+     "number": "557895"
+    },
+    {
+     "label": "D4",
+     "group": 4,
+     "number": "020780"
+    },
+    {
+     "label": "E4",
+     "group": 1,
+     "number": "422057"
+    },
+    {
+     "label": "A5",
+     "group": 4,
+     "number": "360792"
+    },
+    {
+     "label": "B5",
+     "group": 3,
+     "number": "028335"
+    },
+    {
+     "label": "C5",
+     "group": 4,
+     "number": "255708"
+    },
+    {
+     "label": "D5",
+     "group": 1,
+     "number": "532007"
+    },
+    {
+     "label": "E5",
+     "group": 2,
+     "number": "875783"
+    },
+    {
+     "label": "A6",
+     "group": 2,
+     "number": "075878"
+    },
+    {
+     "label": "B6",
+     "group": 3,
+     "number": "377379"
+    },
+    {
+     "label": "C6",
+     "group": 5,
+     "number": "548385"
+    },
+    {
+     "label": "D6",
+     "group": 3,
+     "number": "622020"
+    },
+    {
+     "label": "E6",
+     "group": 1,
+     "number": "521188"
+    },
+    {
+     "label": "A7",
+     "group": 3,
+     "number": "770082"
+    },
+    {
+     "label": "B7",
+     "group": 1,
+     "number": "985578"
+    },
+    {
+     "label": "C7",
+     "group": 5,
+     "number": "176707"
+    },
+    {
+     "label": "D7",
+     "group": 5,
+     "number": "977778"
+    },
+    {
+     "label": "E7",
+     "group": 3,
+     "number": "805053"
+    },
+    {
+     "label": "A8",
+     "group": 2,
+     "number": "305730"
+    },
+    {
+     "label": "B8",
+     "group": 5,
+     "number": "326720"
+    },
+    {
+     "label": "C8",
+     "group": 4,
+     "number": "713317"
+    },
+    {
+     "label": "D8",
+     "group": 3,
+     "number": "533834"
+    },
+    {
+     "label": "E8",
+     "group": 4,
+     "number": "582623"
+    },
+    {
+     "label": "A9",
+     "group": 2,
+     "number": "792202"
+    },
+    {
+     "label": "B9",
+     "group": 1,
+     "number": "223708"
+    },
+    {
+     "label": "C9",
+     "group": 3,
+     "number": "301978"
+    },
+    {
+     "label": "D9",
+     "group": 3,
+     "number": "853207"
+    },
+    {
+     "label": "E9",
+     "group": 3,
+     "number": "797327"
+    },
+    {
+     "label": "A10",
+     "group": 5,
+     "number": "700006"
+    },
+    {
+     "label": "B10",
+     "group": 1,
+     "number": "058842"
+    },
+    {
+     "label": "C10",
+     "group": 1,
+     "number": "332208"
+    },
+    {
+     "label": "D10",
+     "group": 4,
+     "number": "542388"
+    },
+    {
+     "label": "E10",
+     "group": 1,
+     "number": "074785"
+    }
+   ],
+   "note": "병오년 신축월 병술일 — 일간 丙(화) 기운. 목·화·토 오행 번호에 힘을 실었습니다."
+  },
+  {
+   "strategy": "random",
+   "tickets": [
+    {
+     "label": "A",
+     "group": 4,
+     "number": "933705"
+    },
+    {
+     "label": "B",
+     "group": 4,
+     "number": "730561"
+    },
+    {
+     "label": "C",
+     "group": 1,
+     "number": "801544"
+    },
+    {
+     "label": "D",
+     "group": 5,
+     "number": "824385"
+    },
+    {
+     "label": "E",
+     "group": 1,
+     "number": "633868"
+    },
+    {
+     "label": "A2",
+     "group": 2,
+     "number": "675947"
+    },
+    {
+     "label": "B2",
+     "group": 5,
+     "number": "097905"
+    },
+    {
+     "label": "C2",
+     "group": 5,
+     "number": "512950"
+    },
+    {
+     "label": "D2",
+     "group": 2,
+     "number": "681710"
+    },
+    {
+     "label": "E2",
+     "group": 3,
+     "number": "982099"
+    },
+    {
+     "label": "A3",
+     "group": 5,
+     "number": "088495"
+    },
+    {
+     "label": "B3",
+     "group": 2,
+     "number": "165361"
+    },
+    {
+     "label": "C3",
+     "group": 3,
+     "number": "620744"
+    },
+    {
+     "label": "D3",
+     "group": 4,
+     "number": "118231"
+    },
+    {
+     "label": "E3",
+     "group": 4,
+     "number": "561225"
+    },
+    {
+     "label": "A4",
+     "group": 1,
+     "number": "096953"
+    },
+    {
+     "label": "B4",
+     "group": 4,
+     "number": "315663"
+    },
+    {
+     "label": "C4",
+     "group": 4,
+     "number": "410938"
+    },
+    {
+     "label": "D4",
+     "group": 3,
+     "number": "997475"
+    },
+    {
+     "label": "E4",
+     "group": 4,
+     "number": "869910"
+    },
+    {
+     "label": "A5",
+     "group": 5,
+     "number": "178077"
+    },
+    {
+     "label": "B5",
+     "group": 1,
+     "number": "550810"
+    },
+    {
+     "label": "C5",
+     "group": 5,
+     "number": "888419"
+    },
+    {
+     "label": "D5",
+     "group": 2,
+     "number": "106716"
+    },
+    {
+     "label": "E5",
+     "group": 1,
+     "number": "518072"
+    },
+    {
+     "label": "A6",
+     "group": 3,
+     "number": "794857"
+    },
+    {
+     "label": "B6",
+     "group": 1,
+     "number": "514206"
+    },
+    {
+     "label": "C6",
+     "group": 4,
+     "number": "602593"
+    },
+    {
+     "label": "D6",
+     "group": 5,
+     "number": "244405"
+    },
+    {
+     "label": "E6",
+     "group": 5,
+     "number": "256146"
+    },
+    {
+     "label": "A7",
+     "group": 1,
+     "number": "550393"
+    },
+    {
+     "label": "B7",
+     "group": 3,
+     "number": "509583"
+    },
+    {
+     "label": "C7",
+     "group": 4,
+     "number": "400665"
+    },
+    {
+     "label": "D7",
+     "group": 2,
+     "number": "175864"
+    },
+    {
+     "label": "E7",
+     "group": 4,
+     "number": "912945"
+    },
+    {
+     "label": "A8",
+     "group": 5,
+     "number": "872057"
+    },
+    {
+     "label": "B8",
+     "group": 2,
+     "number": "059197"
+    },
+    {
+     "label": "C8",
+     "group": 5,
+     "number": "462327"
+    },
+    {
+     "label": "D8",
+     "group": 5,
+     "number": "591220"
+    },
+    {
+     "label": "E8",
+     "group": 1,
+     "number": "246527"
+    },
+    {
+     "label": "A9",
+     "group": 5,
+     "number": "917338"
+    },
+    {
+     "label": "B9",
+     "group": 2,
+     "number": "672061"
+    },
+    {
+     "label": "C9",
+     "group": 3,
+     "number": "092298"
+    },
+    {
+     "label": "D9",
+     "group": 2,
+     "number": "344816"
+    },
+    {
+     "label": "E9",
+     "group": 2,
+     "number": "499397"
+    },
+    {
+     "label": "A10",
+     "group": 3,
+     "number": "819844"
+    },
+    {
+     "label": "B10",
+     "group": 1,
+     "number": "829277"
+    },
+    {
+     "label": "C10",
+     "group": 4,
+     "number": "450917"
+    },
+    {
+     "label": "D10",
+     "group": 3,
+     "number": "077781"
+    },
+    {
+     "label": "E10",
+     "group": 3,
+     "number": "307074"
+    }
+   ],
+   "note": "균등 확률. 비교 기준용"
+  }
+ ]
+}
